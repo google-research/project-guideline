@@ -446,7 +446,7 @@ void EnvironmentMapRenderer::Render() {
         gl_points.push_back(point.x());
         gl_points.push_back(point.y());
       }
-      glUniform2fv(uniform_line_points_, gl_points.size(), gl_points.data());
+      glUniform2fv(uniform_line_points_, guideline_.size(), gl_points.data());
     } else {
       glUniform1i(uniform_line_point_count_, 0);
     }
@@ -465,7 +465,7 @@ void EnvironmentMapRenderer::Render() {
         obstacle_points.push_back(point.x());
         obstacle_points.push_back(point.y());
       }
-      glUniform2fv(uniform_obstacle_points_, obstacle_points.size(),
+      glUniform2fv(uniform_obstacle_points_, obstacles_.size(),
                    obstacle_points.data());
     } else {
       glUniform1i(uniform_obstacle_point_count_, 0);
