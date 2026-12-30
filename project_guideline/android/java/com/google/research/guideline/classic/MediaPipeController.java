@@ -18,7 +18,6 @@ import static com.google.common.base.Preconditions.checkNotNull;
 import static java.util.Objects.requireNonNull;
 
 import android.graphics.SurfaceTexture;
-import androidx.fragment.app.Fragment;
 import android.util.Log;
 import android.util.Size;
 import android.view.SurfaceHolder;
@@ -27,6 +26,7 @@ import android.view.View;
 import android.view.WindowManager;
 import androidx.annotation.Nullable;
 import androidx.camera.core.Camera;
+import androidx.fragment.app.Fragment;
 import androidx.lifecycle.DefaultLifecycleObserver;
 import androidx.lifecycle.LifecycleOwner;
 import com.google.auto.factory.AutoFactory;
